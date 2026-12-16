@@ -1,0 +1,107 @@
+{
+  "LocationId": "14629",
+  "MealPeriods": [
+    {
+      "MealPeriod": "Dinner",
+      "Stations": [
+        {
+          "Id": "272219",
+          "Name": "Soup",
+          "Sort": 1,
+          "SubCategories": [
+            {
+              "Items": [
+                {
+                  "AddedSugars": null,
+                  "Allergens": "Contains: Milk, Wheat",
+                  "Calories": "6090",
+                  "CaloriesFromFat": "700",
+                  "Cholesterol": "655 mg",
+                  "ContainsEggs": false,
+                  "ContainsFish": false,
+                  "ContainsMilk": true,
+                  "ContainsPeanuts": false,
+                  "ContainsSesame": false,
+                  "ContainsShellfish": false,
+                  "ContainsSoy": false,
+                  "ContainsTreeNuts": false,
+                  "ContainsWheat": true,
+                  "DietaryFiber": "88 g",
+                  "DietaryInformation": "51CCoolFoodMeal;40CEatWell",
+                  "HideFromDigitalSignage": false,
+                  "Ingredients": "Milk, Water, Corn, Onions, Potato, Chicken breast random, Flour , Vegetable base concentrate (Vegetable juices (water, carrot juice concentrate, celery juice concentrate, onion juice concentrate, cabbage juice, tomato juice concentrate), Sugars (maltodextrin, sugar), Salt, Yeast extract, Garlic powder, Concentrated mushroom juice, Celery seed, Citric acid, Spice extract, Natural flavour.), Canola oil, Parsley, Garlic, Salt (Salt, Yellow Prussiate of Soda.), Black pepper",
+                  "IsDeemphasized": true,
+                  "IsGlutenFree": false,
+                  "IsHalal": false,
+                  "IsKosher": false,
+                  "IsVegan": false,
+                  "IsVegetarian": false,
+                  "Price": 0,
+                  "ProductId": "272168_123607_M57756_4_2656",
+                  "ProductImage": null,
+                  "ProductName": "Chicken & Corn Chowder",
+                  "Protein": "322 g",
+                  "SaturatedFat": "40 g",
+                  "Serving": "8000 millilitre",
+                  "ShortDescription": "",
+                  "Sodium": "13910 mg",
+                  "Sort": 1,
+                  "Sugars": "200 g",
+                  "TotalCarbohydrates": "891 g",
+                  "TotalFat": "150 g",
+                  "TransFat": "2 g",
+                  "error": null
+                },
+                {
+                  "AddedSugars": null,
+                  "Allergens": "Contains: ",
+                  "Calories": "2760",
+                  "CaloriesFromFat": "370",
+                  "Cholesterol": "0 mg",
+                  "ContainsEggs": false,
+                  "ContainsFish": false,
+                  "ContainsMilk": false,
+                  "ContainsPeanuts": false,
+                  "ContainsSesame": false,
+                  "ContainsShellfish": false,
+                  "ContainsSoy": false,
+                  "ContainsTreeNuts": false,
+                  "ContainsWheat": false,
+                  "DietaryFiber": "82 g",
+                  "DietaryInformation": "51CCoolFoodMeal;40CEatWell;50CNoDairy;4CVegan;0CVegetarian",
+                  "HideFromDigitalSignage": false,
+                  "Ingredients": "Water, Water, Lentils, Mushrooms, Vegetable base concentrate (Vegetable juices (water, carrot juice concentrate, celery juice concentrate, onion juice concentrate, cabbage juice, tomato juice concentrate), Sugars (maltodextrin, sugar), Salt, Yeast extract, Garlic powder, Concentrated mushroom juice, Celery seed, Citric acid, Spice extract, Natural flavour.), Onions, Carrots, Celery, Pearl barley, Canola oil, Salt (Salt, Yellow Prussiate of Soda.), Garlic, Black pepper, Thyme",
+                  "IsDeemphasized": true,
+                  "IsGlutenFree": false,
+                  "IsHalal": false,
+                  "IsKosher": false,
+                  "IsVegan": true,
+                  "IsVegetarian": true,
+                  "Price": 0,
+                  "ProductId": "272168_123607_M58221_4_6905",
+                  "ProductImage": null,
+                  "ProductName": "Mushroom Barley Soup",
+                  "Protein": "92 g",
+                  "SaturatedFat": "3 g",
+                  "Serving": "8000 millilitre",
+                  "ShortDescription": "",
+                  "Sodium": "19830 mg",
+                  "Sort": 2,
+                  "Sugars": "67 g",
+                  "TotalCarbohydrates": "495 g",
+                  "TotalFat": "47 g",
+                  "TransFat": "0 g",
+                  "error": null
+                }
+              ],
+              "Name": "Made-to-Order/Bulk Recipe",
+              "Sort": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "MenuDate": "12/22/2026",
+  "StoreId": 0
+}
